@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") ;
+        background-size: cover;
+        font-family: Arial;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        height: 100vh;
+        padding: 40px;
+        color: white;
+    }
+
+    .left {
+        width: 50%;
+        font-size: 40px;
+    }
+
+    .right {
+        width: 40%;
+        background: #333;
+        padding: 20px;
+        border-radius: 10px;
+    }
+</style>
+
+<div class="container">
+    <div class="left">
+        Hi, I'm Cuan
+    </div>
+
+    <div class="right">
+        <p>
+            I'm a student in Computer Science In Application 
+            Development and an enthusiast in 3d modelling. 
+            See more info in <a asp-controller="Projects" asp-action="Index">projects</a>
+        </p>
+    </div>
+</div>

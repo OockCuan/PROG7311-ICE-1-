@@ -1,0 +1,7 @@
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\IceTask1Prog7311St10439216.exe
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\appsettings.json
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\IceTask1Prog7311St10439216.dll
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\IceTask1Prog7311St10439216.deps.json
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\IceTask1Prog7311St10439216.runtimeconfig.json
+C:\Users\lab_services_student\Desktop\Prog7311 work\IceTask1Prog7311St10439216\IceTask1Prog7311St10439216\obj\Release\net10.0\PubTmp\Out\IceTask1Prog7311St10439216.pdb

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|c:\\users\\lab_services_student\\desktop\\prog7311 work\\icetask1prog7311st10439216\\icetask1prog7311st10439216\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|solutionrelative:icetask1prog7311st10439216\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|c:\\users\\lab_services_student\\desktop\\prog7311 work\\icetask1prog7311st10439216\\icetask1prog7311st10439216\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|solutionrelative:icetask1prog7311st10439216\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|c:\\users\\lab_services_student\\desktop\\prog7311 work\\icetask1prog7311st10439216\\icetask1prog7311st10439216\\views\\projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|solutionrelative:icetask1prog7311st10439216\\views\\projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|c:\\users\\lab_services_student\\desktop\\prog7311 work\\icetask1prog7311st10439216\\icetask1prog7311st10439216\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|solutionrelative:icetask1prog7311st10439216\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|c:\\users\\lab_services_student\\desktop\\prog7311 work\\icetask1prog7311st10439216\\icetask1prog7311st10439216\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0536B497-5EF3-48FA-91B5-AADF569E3007}|IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216.csproj|solutionrelative:icetask1prog7311st10439216\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Projects\\Index.cshtml",
+              "RelativeDocumentMoniker": "IceTask1Prog7311St10439216\\Views\\Projects\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Projects\\Index.cshtml",
+              "RelativeToolTip": "IceTask1Prog7311St10439216\\Views\\Projects\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T15:53:38.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "IceTask1Prog7311St10439216\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "IceTask1Prog7311St10439216\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:50:31.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "IceTask1Prog7311St10439216\\Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "IceTask1Prog7311St10439216\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:50:29.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "IceTask1Prog7311St10439216\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "IceTask1Prog7311St10439216\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvx0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T15:45:16.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "IceTask1Prog7311St10439216\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog7311 work\\IceTask1Prog7311St10439216\\IceTask1Prog7311St10439216\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "IceTask1Prog7311St10439216\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T15:25:37.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
